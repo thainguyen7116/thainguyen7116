@@ -56,20 +56,21 @@
   </tr>
 </table>
 
+
 ### GitHub Overview
 
 <table width="100%">
   <tr>
     <td colspan="2" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thainguyen7116&theme=github_dark" width="100%" alt="Profile Details" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thainguyen7116&theme=github_dark&v=2" width="100%" alt="Profile Details" />
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thainguyen7116&theme=github_dark" width="100%" alt="GitHub Commit Stats" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thainguyen7116&theme=github_dark&v=2" width="100%" alt="GitHub Commit Stats" />
     </td>
     <td width="50%" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thainguyen7116&theme=github_dark" width="100%" alt="Top Languages Donut Chart" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thainguyen7116&theme=github_dark&v=2" width="100%" alt="Top Languages Donut Chart" />
     </td>
   </tr>
-</table>
+</table>>
