@@ -34,6 +34,14 @@
 ---
 
 ### 📫 Connect With Me
+---
+
+### 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=thainguyen7116&show_icons=true&hide_border=true&title_color=2563eb&icon_color=2563eb" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thainguyen7116&layout=compact&hide_border=true&title_color=2563eb" height="150" alt="Top Languages" />
+</p>
 
 <p align="left">
   <a href="mailto:thainguyen7112006@gmail.com">
