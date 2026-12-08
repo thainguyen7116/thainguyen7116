@@ -1,6 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0D1117,100:161B22&height=165&section=header&text=Nguyen%20Thai%20Nguyen&fontSize=38&fontColor=F0F6FC&fontAlignY=42&desc=Information%20Technology%20Student%20%40%20UTH&descAlignY=68&descSize=15" width="100%" alt="Nguyen Thai Nguyen" />
-
-<br />
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=175&section=header&text=Nguyen%20Thai%20Nguyen&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=IT%20Student%20%40%20UTH&descAlignY=62&descSize=16" width="100%" alt="Nguyen Thai Nguyen" />
+</div>
 
 <table width="100%">
   <tr>
