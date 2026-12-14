@@ -1,4 +1,6 @@
-![Nguyen Thai Nguyen](./assets/banner.svg)
+![Starry night sky](./assets/banner.svg)
+
+### Nguyen Thai Nguyen
 
 IT student at **University of Transport Ho Chi Minh City (UTH)**, focusing on full-stack web development (React, Node.js), relational databases, and deploying practical applications.
 
