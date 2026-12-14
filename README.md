@@ -15,8 +15,8 @@ IT student at **University of Transport Ho Chi Minh City (UTH)**, focusing on fu
 - **[Students-Attendance-System](https://github.com/thainguyen7116/Students-Attendance-System)**
   Student attendance management application written in C++ with OOP design, separate student/teacher views, and file-based storage.
 
-- **[Chat-server-va-chat-voi-2-client](https://github.com/thainguyen7116/Chat-server-va-chat-voi-2-client)**
-  TCP socket echo and multi-client chat application written in Python.
+- **[NET_262701303_06 — TCP Desktop Chat](https://github.com/kuuhaku15022006/NET_262701303_06)** *(team project)*
+  Desktop client-server chat application built with C++17 and Qt6 (Widgets, Network, Sql). Uses async TCP sockets with newline-delimited JSON framing, salted SHA-256 authentication, and automatic reconnection.
 
 ---
 
