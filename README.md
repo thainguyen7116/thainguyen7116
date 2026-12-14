@@ -1,4 +1,4 @@
-### Nguyen Thai Nguyen
+![Nguyen Thai Nguyen](./assets/banner.svg)
 
 IT student at **University of Transport Ho Chi Minh City (UTH)**, focusing on full-stack web development (React, Node.js), relational databases, and deploying practical applications.
 
