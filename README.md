@@ -1,31 +1,43 @@
 ![Starry night sky](./assets/banner.svg)
 
-### Nguyen Thai Nguyen
+# Nguyen Thai Nguyen
 
-IT student at **University of Transport Ho Chi Minh City (UTH)**, focusing on full-stack web development (React, Node.js), relational databases, and deploying practical applications.
+3rd-year Information Technology student at **University of Transport Ho Chi Minh City (UTH)**, currently preparing for an internship. My main interest leans slightly toward **Information Security**, alongside **web development** and **networked systems**.
 
-- Location: Ho Chi Minh City, Vietnam
-- Email: [thainguyen7112006@gmail.com](mailto:thainguyen7112006@gmail.com)
+I may not be the smartest person in the room, so I make up for it by being consistent: I dig in until I understand how things connect, stick with bugs until they actually work, and finish what I start instead of leaving projects halfway.
 
----
-
-### Selected Projects
-
-- **[So Chi Tieu](https://github.com/thainguyen7116/Quan-ly-chi-tieu)** ([Live demo](https://quan-ly-chi-tieu-five-fawn.vercel.app))
-  Personal finance web app (PWA) for tracking daily expenses, managing multiple wallets, and planning monthly budgets. Built with React, Tailwind CSS, Express, and SQLite/Turso; deployed on Vercel and Render with GitHub Actions CI and Gmail OTP auth.
-
-- **[Students-Attendance-System](https://github.com/thainguyen7116/Students-Attendance-System)**
-  Student attendance management application written in C++ with OOP design, separate student/teacher views, and file-based storage.
-
-- **[NET_262701303_06](https://github.com/kuuhaku15022006/NET_262701303_06)** *(team project)*
-  Desktop client-server chat application built with C++17 and Qt6 (Widgets, Network, Sql). Uses async TCP sockets with newline-delimited JSON framing, salted SHA-256 authentication, and automatic reconnection.
+- **Location:** Ho Chi Minh City, Vietnam
+- **Email:** [thainguyen7112006@gmail.com](mailto:thainguyen7112006@gmail.com)
+- **Status:** Open to internship opportunities and project collaborations
 
 ---
 
-### Tech Stack
+## How I Work
 
-- **Languages:** JavaScript, HTML/CSS, C++, Python, C#, Java
-- **Frontend:** React, Vite, Tailwind CSS, Recharts, PWA
-- **Backend & API:** Node.js, Express, REST API, JWT, Zod
+- **Understand the flow first:** When facing a new problem or technology, I take time to read docs and break down the overall flow before jumping into implementation.
+- **Hands-on delivery:** On day-to-day tasks, I am most comfortable turning clear requirements into working web features, managing Git/GitHub workflows, and deploying live apps (Vercel, Render, cloud databases).
+- **Practical AI-assisted workflow:** I regularly work with **Antigravity**, **ChatGPT**, **Gemini**, and **Claude** to turn ideas into working prototypes faster by breaking down requirements, prompting clear flows, and steering each step. I treat AI as a tool to move faster and learn — never blindly copy-pasting — and I stay responsible for testing every flow myself and making sure the live result actually works.
+- **Willing to start small:** I don't mind picking up small or unglamorous tasks first if they help the team and help me learn real-world engineering habits faster.
+
+---
+
+## Personal Project
+
+- **[So Chi Tieu](https://github.com/thainguyen7116/Quan-ly-chi-tieu)** · [Live Demo](https://quan-ly-chi-tieu-five-fawn.vercel.app)
+  Personal finance web app (installable PWA) built to track daily expenses, multiple wallets, and monthly/weekly budgets online 24/7.
+  `React` · `Vite` · `Tailwind CSS` · `Node.js` · `Express` · `SQLite / Turso` · `Vercel` · `Render`
+
+*Coursework and team repositories (including Information Security and C++/Qt networking projects) are available directly in the [Repositories](https://github.com/thainguyen7116?tab=repositories) tab.*
+
+---
+
+## Tech Stack
+
+- **Languages:** JavaScript, Python, C++, HTML/CSS *(coursework familiarity with C#)*
+- **Web & Backend:** React, Vite, Tailwind CSS, Node.js, Express, REST API, JWT, PWA
 - **Database:** SQLite / Turso (libSQL), MySQL
-- **Tools & Deployment:** Git, GitHub Actions, Vercel, Render, Qt, VS Code, XAMPP
+- **Deployment & Tools:** Git, GitHub, GitHub Actions, Vercel, Render, VS Code, Antigravity, ChatGPT, Gemini, Claude
+
+---
+
+Looking for an internship where I can learn from experienced engineers, work on real products, and contribute reliably from day one — feel free to reach out via [email](mailto:thainguyen7112006@gmail.com).
